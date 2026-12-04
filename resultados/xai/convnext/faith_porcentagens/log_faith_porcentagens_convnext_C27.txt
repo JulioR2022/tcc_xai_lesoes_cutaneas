@@ -1,0 +1,27 @@
+
+===== 2026-11-30 18:51 =====
+python 3.12.10 | torch 2.6.0+cu124 | torchvision 0.21.0+cu124 | timm 1.0.31 | grad-cam 1.5.7 | numpy 2.4.3 | scipy 1.17.1 | pandas 3.0.2 | NVIDIA GeForce RTX 3060 Laptop GPU (6.0 GB)
+== convnext C27 | técnicas ['gradcampp', 'layercam', 'scorecam'] | 599 imagens | porcentagens 2% (12 de 576 regiões), 5% (29 de 576 regiões), 10% (58 de 576 regiões) | 50 sorteios | batch_metricas 16
+  59/599 imagens | 2.8 min | 2.85 s/imagem | restam ~25.6 min | 599 imagens levariam ~28 min
+  118/599 imagens | 5.8 min | 2.93 s/imagem | restam ~23.5 min | 599 imagens levariam ~29 min
+  177/599 imagens | 8.8 min | 2.98 s/imagem | restam ~21.0 min | 599 imagens levariam ~30 min
+  236/599 imagens | 11.8 min | 3.01 s/imagem | restam ~18.2 min | 599 imagens levariam ~30 min
+  295/599 imagens | 14.9 min | 3.03 s/imagem | restam ~15.4 min | 599 imagens levariam ~30 min
+  354/599 imagens | 18.0 min | 3.04 s/imagem | restam ~12.4 min | 599 imagens levariam ~30 min
+  413/599 imagens | 21.0 min | 3.05 s/imagem | restam ~9.5 min | 599 imagens levariam ~30 min
+  472/599 imagens | 24.1 min | 3.06 s/imagem | restam ~6.5 min | 599 imagens levariam ~31 min
+  531/599 imagens | 27.1 min | 3.06 s/imagem | restam ~3.5 min | 599 imagens levariam ~31 min
+  590/599 imagens | 30.2 min | 3.07 s/imagem | restam ~0.5 min | 599 imagens levariam ~31 min
+  599/599 imagens | 30.6 min | 3.07 s/imagem | restam ~0.0 min | 599 imagens levariam ~31 min
+                  n  mediana  frac_pos  p_wilcoxon  mediana_salva
+tecnica   frac                                                   
+gradcampp 0.02  599    0.057     0.561       0.000          0.072
+          0.05  599    0.079     0.594       0.000          0.072
+          0.10  599    0.090     0.603       0.000          0.072
+layercam  0.02  599    0.142     0.720       0.000          0.147
+          0.05  599    0.168     0.775       0.000          0.147
+          0.10  599    0.186     0.798       0.000          0.147
+scorecam  0.02  599    0.000     0.409       0.021          0.000
+          0.05  599    0.000     0.441       0.000          0.000
+          0.10  599    0.000     0.452       0.000          0.000
+fim: convnext C27 | 599 imagens em 30.6 min (3.07 s/imagem)

@@ -1,0 +1,63 @@
+
+===== 2026-11-27 12:59 =====
+python 3.13.16 | torch 2.14.1+cu130 | torchvision 0.29.1+cu130 | timm 1.0.31 | grad-cam 1.5.7 | numpy 2.4.6 | scipy 1.16.3 | pandas 2.2.3 | Tesla T4 (14.6 GB)
+== convnext C27 | layercam | lote 8, batch_metricas 32, lote_sanidade 4
+  56/599 imagens | 3.2 min | restam ~31.2 min
+  104/599 imagens | 6.0 min | restam ~28.6 min
+  152/599 imagens | 8.8 min | restam ~25.9 min
+  200/599 imagens | 11.6 min | restam ~23.2 min
+  256/599 imagens | 14.9 min | restam ~20.0 min
+  304/599 imagens | 17.7 min | restam ~17.2 min
+  352/599 imagens | 20.5 min | restam ~14.4 min
+  400/599 imagens | 23.3 min | restam ~11.6 min
+  456/599 imagens | 26.6 min | restam ~8.3 min
+  504/599 imagens | 29.4 min | restam ~5.5 min
+  552/599 imagens | 32.2 min | restam ~2.7 min
+  599/599 imagens | 35.0 min | restam ~0.0 min
+   acuracia 0.7963 | ganho_aopc mediano 0.121 | faith_corr mediana 0.147 | 35.0 min
+   sanidade (599 imagens, 14.3 min): meio (features.5) = -0.133 | ultima = 0.416
+fim: convnext C27 em 49.5 min | arquivos em /content/drive/MyDrive/Colab Notebooks/tcc/resultados/xai/convnext
+
+===== 2026-11-27 13:00 =====
+python 3.13.16 | torch 2.14.1+cu130 | torchvision 0.29.1+cu130 | timm 1.0.31 | grad-cam 1.5.7 | numpy 2.4.6 | scipy 1.16.3 | pandas 2.2.3 | Tesla T4 (14.6 GB)
+== convnext C27 | gradcampp | lote 8, batch_metricas 32, lote_sanidade 4
+  56/599 imagens | 3.6 min | restam ~34.7 min
+  104/599 imagens | 6.7 min | restam ~31.8 min
+  152/599 imagens | 9.8 min | restam ~28.9 min
+  200/599 imagens | 12.9 min | restam ~25.8 min
+  256/599 imagens | 16.6 min | restam ~22.3 min
+  304/599 imagens | 19.8 min | restam ~19.2 min
+  352/599 imagens | 22.9 min | restam ~16.1 min
+  400/599 imagens | 26.0 min | restam ~13.0 min
+  456/599 imagens | 29.7 min | restam ~9.3 min
+  504/599 imagens | 32.8 min | restam ~6.2 min
+  552/599 imagens | 35.9 min | restam ~3.1 min
+  599/599 imagens | 39.0 min | restam ~0.0 min
+   acuracia 0.7963 | ganho_aopc mediano 0.077 | faith_corr mediana 0.153 | 39.1 min
+   sanidade (599 imagens, 14.6 min): meio (features.5) = -0.067 | ultima = 0.272
+fim: convnext C27 em 53.8 min | arquivos em /content/drive/MyDrive/Colab Notebooks/tcc/resultados/xai/convnext
+
+===== 2026-11-27 14:06 =====
+python 3.13.16 | torch 2.14.1+cu130 | torchvision 0.29.1+cu130 | timm 1.0.31 | grad-cam 1.5.7 | numpy 2.4.6 | scipy 1.16.3 | pandas 2.2.3 | Tesla T4 (14.6 GB)
+== convnext C27 | scorecam | lote 8, batch_metricas 32, lote_sanidade 4, batch_scorecam 32
+  56/599 imagens | 14.3 min | restam ~138.5 min
+  104/599 imagens | 25.3 min | restam ~120.4 min
+  152/599 imagens | 38.0 min | restam ~111.6 min
+  200/599 imagens | 48.9 min | restam ~97.6 min
+  256/599 imagens | 63.4 min | restam ~84.9 min
+  304/599 imagens | 76.7 min | restam ~74.4 min
+  352/599 imagens | 89.4 min | restam ~62.7 min
+  400/599 imagens | 101.0 min | restam ~50.3 min
+  456/599 imagens | 115.3 min | restam ~36.1 min
+  504/599 imagens | 127.2 min | restam ~24.0 min
+  552/599 imagens | 138.7 min | restam ~11.8 min
+  599/599 imagens | 151.4 min | restam ~0.0 min
+   acuracia 0.7963 | ganho_aopc mediano 0.043 | faith_corr mediana 0.037 | 151.4 min
+
+===== 2026-11-28 18:45 =====
+python 3.13.16 | torch 2.14.1+cu130 | torchvision 0.29.1+cu130 | timm 1.0.31 | grad-cam 1.5.7 | numpy 2.4.6 | scipy 1.16.3 | pandas 2.2.3 | Tesla T4 (14.6 GB)
+== convnext C27 | scorecam | lote 8, batch_metricas 32, lote_sanidade 4, batch_scorecam 32
+   retomar: usando convnext_C27_scorecam_ham.csv e convnext_C27_scorecam_ham.npz já gerados (pula mapas e métricas)
+   acuracia 0.7963 | ganho_aopc mediano 0.043 | faith_corr mediana 0.037 | 0.0 min
+   sanidade (35 imagens, 60.7 min): meio (features.5) = -0.016 | ultima = 0.030
+fim: convnext C27 em 60.9 min | arquivos em /content/drive/MyDrive/Colab Notebooks/tcc/resultados/xai/convnext

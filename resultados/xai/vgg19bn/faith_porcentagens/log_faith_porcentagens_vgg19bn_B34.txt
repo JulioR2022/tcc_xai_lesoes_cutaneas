@@ -1,0 +1,27 @@
+
+===== 2026-11-30 19:56 =====
+python 3.12.10 | torch 2.6.0+cu124 | torchvision 0.21.0+cu124 | timm 1.0.31 | grad-cam 1.5.7 | numpy 2.4.3 | scipy 1.17.1 | pandas 3.0.2 | NVIDIA GeForce RTX 3060 Laptop GPU (6.0 GB)
+== vgg19bn B34 | técnicas ['gradcampp', 'layercam', 'scorecam'] | 599 imagens | porcentagens 2% (12 de 576 regiões), 5% (29 de 576 regiões), 10% (58 de 576 regiões) | 50 sorteios | batch_metricas 8
+  59/599 imagens | 2.2 min | 2.29 s/imagem | restam ~20.6 min | 599 imagens levariam ~23 min
+  118/599 imagens | 4.5 min | 2.27 s/imagem | restam ~18.2 min | 599 imagens levariam ~23 min
+  177/599 imagens | 6.7 min | 2.27 s/imagem | restam ~16.0 min | 599 imagens levariam ~23 min
+  236/599 imagens | 8.9 min | 2.27 s/imagem | restam ~13.7 min | 599 imagens levariam ~23 min
+  295/599 imagens | 11.1 min | 2.27 s/imagem | restam ~11.5 min | 599 imagens levariam ~23 min
+  354/599 imagens | 13.4 min | 2.26 s/imagem | restam ~9.2 min | 599 imagens levariam ~23 min
+  413/599 imagens | 15.6 min | 2.26 s/imagem | restam ~7.0 min | 599 imagens levariam ~23 min
+  472/599 imagens | 17.8 min | 2.26 s/imagem | restam ~4.8 min | 599 imagens levariam ~23 min
+  531/599 imagens | 20.0 min | 2.26 s/imagem | restam ~2.6 min | 599 imagens levariam ~23 min
+  590/599 imagens | 22.2 min | 2.26 s/imagem | restam ~0.3 min | 599 imagens levariam ~23 min
+  599/599 imagens | 22.6 min | 2.26 s/imagem | restam ~0.0 min | 599 imagens levariam ~23 min
+                  n  mediana  frac_pos  p_wilcoxon  mediana_salva
+tecnica   frac                                                   
+gradcampp 0.02  599    0.327     0.855         0.0          0.356
+          0.05  599    0.361     0.880         0.0          0.356
+          0.10  599    0.348     0.893         0.0          0.356
+layercam  0.02  599    0.322     0.853         0.0          0.363
+          0.05  599    0.370     0.868         0.0          0.363
+          0.10  599    0.356     0.912         0.0          0.363
+scorecam  0.02  599    0.210     0.755         0.0          0.284
+          0.05  599    0.279     0.810         0.0          0.284
+          0.10  599    0.307     0.856         0.0          0.284
+fim: vgg19bn B34 | 599 imagens em 22.6 min (2.26 s/imagem)

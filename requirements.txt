@@ -1,0 +1,24 @@
+# Dependências do repositório. Para GPU, instale antes o torch/torchvision com CUDA conforme
+# https://pytorch.org/get-started/locally/ (ex.: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124)
+#
+# Versões usadas no TCC:
+#   treino (local, RTX 3060 6 GB): Python 3.12, torch 2.6.0+cu124, torchvision 0.21.0
+#   XAI (Google Colab, T4/L4/A100): Python 3.13, torch 2.14.1+cu130, torchvision 0.29.1
+# timm e grad-cam ficam fixos: mudam a implementação das técnicas e dos modelos usados no XAI.
+
+torch>=2.6
+torchvision>=0.21
+timm==1.0.31
+grad-cam==1.5.7
+lion-pytorch>=0.2.4
+torchmetrics>=1.9
+calflops>=0.3.2
+transformers          # exigido pelo calflops
+scikit-learn>=1.5
+numpy>=2.0
+scipy>=1.14
+pandas>=2.2
+matplotlib>=3.9
+pillow>=10
+tqdm
+jupyter

@@ -1,0 +1,24 @@
+# Ambientes virtuais
+.venv*/
+venv/
+env/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Base de dados (baixada e preparada localmente; ver README)
+dados/ham10000/
+dados/brutos/
+
+# Pesos e checkpoints (grandes demais para o GitHub)
+pesos/
+*.pth
+
+# Figuras regeneradas pelos scripts e notebooks (~60 MB)
+resultados/xai/figuras/
+
+# Sistema
+.DS_Store
+Thumbs.db
