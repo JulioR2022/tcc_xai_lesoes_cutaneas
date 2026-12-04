@@ -160,4 +160,4 @@ python figuras/gerar_h2_erros.py        # erros de alta confiança: mapa predito
 
 ## Licença
 
-Defina a licença antes de publicar (por exemplo, MIT para o código). A base HAM10000 tem termos de uso próprios; consulte os termos no Harvard Dataverse antes de redistribuir as imagens.
+Este projeto está licenciado sob a [Licença MIT](LICENSE) para o código. A base HAM10000 tem termos de uso próprios; consulte os termos no Harvard Dataverse antes de redistribuir as imagens.
